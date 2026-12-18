@@ -1,0 +1,8 @@
+{
+  "groups": {"walls": {"objects": ["West", "East", "South", "North"]}},
+  "checks": [
+    {"name": "Ширина", "source": "Учебный план", "group": "walls", "kind": "span", "point_mm": [2000,1500,1200], "axis": "X", "expected_mm": 4000, "tolerance_mm": 0.1},
+    {"name": "Глубина", "source": "Учебный план", "group": "walls", "kind": "span", "point_mm": [2000,1500,1200], "axis": "Y", "expected_mm": 3000, "tolerance_mm": 0.1},
+    {"name": "Верх стен", "source": "Учебный разрез", "group": "walls", "kind": "max", "axis": "Z", "expected_mm": 2800, "tolerance_mm": 0.1}
+  ]
+}
